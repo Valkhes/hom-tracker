@@ -1,0 +1,1864 @@
+{
+  "schema_version": 1,
+  "group_id": "A36040F2-3C38-4378-A065-E7D3C96D5194",
+  "categories": [
+    {
+      "id": 499,
+      "name": "Les fondamentaux",
+      "mastery_achievement_id": 10076,
+      "mastery_claim_id": 9588,
+      "target_count": 35,
+      "tier_thresholds": [
+        7,
+        14,
+        21,
+        28,
+        35
+      ],
+      "gw3_rewards": [
+        {
+          "threshold": 7,
+          "label": "Armure intérieure d'obsidienne (GW3)"
+        },
+        {
+          "threshold": 14,
+          "label": "Armure extérieure d'obsidienne (GW3)"
+        },
+        {
+          "threshold": 21,
+          "label": "Peinture faciale de réveil (GW3)"
+        },
+        {
+          "threshold": 28,
+          "label": "Heaume d'obsidienne (GW3)"
+        },
+        {
+          "threshold": 35,
+          "label": "Teinture de prestige : Blanc fondamental (GW3) + Étincelle (GW2)"
+        }
+      ]
+    },
+    {
+      "id": 497,
+      "name": "Joueur contre Joueur",
+      "mastery_achievement_id": 9819,
+      "mastery_claim_id": 9806,
+      "target_count": 20,
+      "tier_thresholds": [
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "gw3_rewards": [
+        {
+          "threshold": 4,
+          "label": "Palier 1 JcJ (GW3)"
+        },
+        {
+          "threshold": 8,
+          "label": "Palier 2 JcJ (GW3)"
+        },
+        {
+          "threshold": 12,
+          "label": "Palier 3 JcJ (GW3)"
+        },
+        {
+          "threshold": 16,
+          "label": "Palier 4 JcJ (GW3)"
+        },
+        {
+          "threshold": 20,
+          "label": "Maîtrise JcJ + Étincelle : Noir antagoniste (GW2)"
+        }
+      ]
+    },
+    {
+      "id": 493,
+      "name": "Monde contre Monde",
+      "mastery_achievement_id": 9715,
+      "mastery_claim_id": 9535,
+      "target_count": 20,
+      "tier_thresholds": [
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "gw3_rewards": [
+        {
+          "threshold": 4,
+          "label": "Palier 1 McM (GW3)"
+        },
+        {
+          "threshold": 8,
+          "label": "Palier 2 McM (GW3)"
+        },
+        {
+          "threshold": 12,
+          "label": "Palier 3 McM (GW3)"
+        },
+        {
+          "threshold": 16,
+          "label": "Palier 4 McM (GW3)"
+        },
+        {
+          "threshold": 20,
+          "label": "Maîtrise McM + Étincelle : Gris Brumepierre (GW2)"
+        }
+      ]
+    }
+  ],
+  "meta_mastery_id": 9639,
+  "meta_campaigns_id": 10059,
+  "intro_achievement_id": 10122,
+  "objectives": [
+    {
+      "wrapper_id": 9488,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Avant-gardiste",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "PvE",
+      "difficulty": "Easy",
+      "estimated_minutes": 90,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pve"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9502,
+      "source_id": 9505,
+      "category_id": 499,
+      "name": "Foule d'événements : élimination de boss de raid",
+      "default_max": 100,
+      "requirement": "Obtenir 100 points de progression en éliminant des boss de raid.",
+      "mode": "Raids",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "raid",
+        "evenements"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9545,
+      "source_id": 9490,
+      "category_id": 499,
+      "name": "Propriétaire de cachet légendaire",
+      "default_max": 1,
+      "requirement": "Lier un cachet légendaire.",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9567,
+      "source_id": 9694,
+      "category_id": 499,
+      "name": "Ère fractale : archétypes libres",
+      "default_max": 1000,
+      "requirement": "Remporter 1000 points de progression en terminant des fractales dans les Fractales des Brumes en utilisant n'importe quel archétype.",
+      "mode": "Fractals",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "fractales"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9571,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Dieu parmi les Hommes",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pve"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9584,
+      "source_id": 9732,
+      "category_id": 499,
+      "name": "Achèvement de carte : cœurs de renommée terminés",
+      "default_max": 50,
+      "requirement": "Avoir un personnage qui a terminé 50 cœurs de renommée. Votre progression peut augmenter quand vous : • terminez un nouveau cœur de renommée • consultez un Archiviste à l'Œil du Nord",
+      "mode": "PvE",
+      "difficulty": "Easy",
+      "estimated_minutes": 45,
+      "solo_friendly": true,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste",
+        "exploration"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9592,
+      "source_id": 9885,
+      "category_id": 499,
+      "name": "Propriétaire d'ensemble d'armure légendaire",
+      "default_max": 6,
+      "requirement": "Lier six pièces d'armure légendaire unique. Les ensembles suivants sont éligibles : • Eikasia, le Palpe-Brumes • Émissaire perfectionné • Héros triomphant • Héros triomphant de la forge des Brumes • Glorieux ardent • Glorieux héros • Glorieux héros de la forge des Brumes • Obsidienne",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9599,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Expert des fractales",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "Fractals",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "fractales"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9646,
+      "source_id": 10083,
+      "category_id": 499,
+      "name": "Propriétaire d'arme légendaire",
+      "default_max": 1,
+      "requirement": "Lier arme légendaire unique.",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9651,
+      "source_id": 9623,
+      "category_id": 499,
+      "name": "Foule d'événements : éliminations de boss de raid en session rapide",
+      "default_max": 50,
+      "requirement": "Obtenir 50 points de progression en éliminant des boss de raid en session rapide.",
+      "mode": "Raids",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "raid",
+        "evenements"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9654,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Adepte des fractales",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "Fractals",
+      "difficulty": "Medium",
+      "estimated_minutes": 180,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "fractales"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9656,
+      "source_id": 9798,
+      "category_id": 499,
+      "name": "Achèvement de carte : sites remarquables découverts",
+      "default_max": 500,
+      "requirement": "Avoir un personnage qui a découvert 500 sites remarquables. Votre progression peut augmenter quand vous : • découvrez un nouveau site remarquable • consultez un Archiviste à l'Œil du Nord",
+      "mode": "PvE",
+      "difficulty": "Easy",
+      "estimated_minutes": 45,
+      "solo_friendly": true,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste",
+        "exploration"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9677,
+      "source_id": 9487,
+      "category_id": 499,
+      "name": "Véritable dépensier : les fondamentaux",
+      "default_max": 100,
+      "requirement": "Acheter 100 coupons du Panthéon dans l'onglet \"Fondamentaux\" du courtier de surplus à l'Œil du Nord.",
+      "mode": "PvE",
+      "difficulty": "Medium",
+      "estimated_minutes": 180,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pve"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9699,
+      "source_id": 9517,
+      "category_id": 499,
+      "name": "Foule d'événements : convergences",
+      "default_max": 60,
+      "requirement": "Terminer 60 convergences. Les convergences suivantes sont éligibles : • Nayos extérieur • Mont Balrior • Cœur de l'éternité",
+      "mode": "Raids",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "raid",
+        "evenements"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9701,
+      "source_id": 9774,
+      "category_id": 499,
+      "name": "Ramassage : mondial",
+      "default_max": 2500,
+      "requirement": "Ramasser des ressources fois.",
+      "mode": "PvE",
+      "difficulty": "Medium",
+      "estimated_minutes": 180,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pve"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9702,
+      "source_id": 9553,
+      "category_id": 499,
+      "name": "Préparatifs de combat",
+      "default_max": 1,
+      "requirement": "Équiper de l'équipement de rareté élevée ou supérieure dans les emplacements requis.",
+      "mode": "PvE",
+      "difficulty": "Easy",
+      "estimated_minutes": 45,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "equipement"
+      ],
+      "tip": "Très rapide : équipe simplement l'équipement de la rareté demandée sur un personnage."
+    },
+    {
+      "wrapper_id": 9703,
+      "source_id": 9594,
+      "category_id": 499,
+      "name": "Accomplisseur acclamé",
+      "default_max": 10000,
+      "requirement": "Remporter au moins 10 000 points de succès.",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "points-succes"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9729,
+      "source_id": 9946,
+      "category_id": 499,
+      "name": "Arme légendaire – Triple menace",
+      "default_max": 3,
+      "requirement": "Lier arme légendaire unique.",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9734,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Collectionneur de reliques légendaires",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9738,
+      "source_id": 9766,
+      "category_id": 499,
+      "name": "Accomplisseur respecté",
+      "default_max": 5000,
+      "requirement": "Remporter au moins 5000 points de succès.",
+      "mode": "PvE",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "points-succes"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9771,
+      "source_id": 9823,
+      "category_id": 499,
+      "name": "Foule d'événements : intervention d'urgence tyrienne",
+      "default_max": 2000,
+      "requirement": "Remporter 2000 points de progression en terminant des événements en Tyrie.",
+      "mode": "PvE",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "evenements"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9782,
+      "source_id": 9989,
+      "category_id": 499,
+      "name": "Propriétaire de sac à dos légendaire : Ad Infinitum",
+      "default_max": 1,
+      "requirement": "Lier le sac à dos légendaire Ad Infinitum.",
+      "mode": "Fractals",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9812,
+      "source_id": 9582,
+      "category_id": 499,
+      "name": "Foule d'événements : méta-succès de festival annuel",
+      "default_max": 1,
+      "requirement": "Tant qu'un festival est actif, terminer le méta-succès de festival annuel associé. Remarque : la complétion de ce succès ne sera pas réinitialisée.",
+      "mode": "PvE",
+      "difficulty": "Easy",
+      "estimated_minutes": 90,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "evenements"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9828,
+      "source_id": 9686,
+      "category_id": 499,
+      "name": "Préparatifs légendaires",
+      "default_max": 1,
+      "requirement": "Équiper de l'équipement de rareté légendaire dans les emplacements requis.",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire",
+        "equipement"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9851,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Enquête invasive",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "PvE",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pve"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9875,
+      "source_id": 9676,
+      "category_id": 499,
+      "name": "Esprit aventureux : mondial",
+      "default_max": 500,
+      "requirement": "Remporter 500 coffres en terminant n'importe quelle aventure. Les classements supérieurs confèrent davantage de progression.",
+      "mode": "PvE",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pve"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9877,
+      "source_id": 9641,
+      "category_id": 499,
+      "name": "Achèvement de carte : défis de héros terminés",
+      "default_max": 50,
+      "requirement": "Avoir un personnage qui a terminé 50 défis de héros. Votre progression peut augmenter quand vous : • terminez un nouveau défi de héros • consultez un Archiviste à l'Œil du Nord",
+      "mode": "PvE",
+      "difficulty": "Easy",
+      "estimated_minutes": 45,
+      "solo_friendly": true,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste",
+        "exploration"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9879,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Plus près des étoiles",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "PvE",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pve"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9883,
+      "source_id": 10011,
+      "category_id": 499,
+      "name": "Achèvement de carte : cartes terminées",
+      "default_max": 6,
+      "requirement": "Remporter 100% d'achèvement de la carte dans 6 cartes. Votre progression peut augmenter quand vous : • terminez une nouvelle carte • consultez un Archiviste à l'Œil du Nord",
+      "mode": "PvE",
+      "difficulty": "Easy",
+      "estimated_minutes": 45,
+      "solo_friendly": true,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste",
+        "exploration"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9893,
+      "source_id": 9744,
+      "category_id": 499,
+      "name": "Propriétaire de rune légendaire",
+      "default_max": 1,
+      "requirement": "Lier une rune légendaire.",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9897,
+      "source_id": 9723,
+      "category_id": 499,
+      "name": "Propriétaire de pièce d'armure légendaire",
+      "default_max": 1,
+      "requirement": "Lier une pièce d'armure légendaire unique. Les ensembles suivants sont éligibles : • Eikasia, le Palpe-Brumes • Émissaire perfectionné • Héros triomphant • Héros triomphant de la forge des Brumes • Glorieux ardent • Glorieux héros • Glorieux héros de la forge des Brumes • Obsidienne",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9905,
+      "source_id": 9841,
+      "category_id": 499,
+      "name": "Préparatifs d'exploration",
+      "default_max": 1,
+      "requirement": "Équiper de l'équipement de rareté exotique ou supérieure dans les emplacements requis.",
+      "mode": "PvE",
+      "difficulty": "Trivial",
+      "estimated_minutes": 10,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "equipement"
+      ],
+      "tip": "Très rapide : équipe simplement l'équipement de la rareté demandée sur un personnage."
+    },
+    {
+      "wrapper_id": 9919,
+      "source_id": 10033,
+      "category_id": 499,
+      "name": "Foule d'événements : finisseur d'événements tyriens",
+      "default_max": 200,
+      "requirement": "Remporter 200 points de progression en terminant des événements en Tyrie.",
+      "mode": "PvE",
+      "difficulty": "Medium",
+      "estimated_minutes": 180,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "evenements"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9923,
+      "source_id": 9961,
+      "category_id": 499,
+      "name": "Que l'aventure commence",
+      "default_max": 2,
+      "requirement": "Atteindre le niveau 2 avec un personnage de votre compte.",
+      "mode": "PvE",
+      "difficulty": "Trivial",
+      "estimated_minutes": 10,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pve"
+      ],
+      "tip": "Quasi instantané : connecte un personnage de niveau 2 ou plus et revendique."
+    },
+    {
+      "wrapper_id": 9938,
+      "source_id": 9540,
+      "category_id": 499,
+      "name": "Fana de miniatures",
+      "default_max": 400,
+      "requirement": "Déverrouiller 400 miniatures uniques à la garde-robe de votre compte. Votre progression peut augmenter quand vous : • déverrouillez une nouvelle miniature • consultez un Archiviste à l'Œil du Nord",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9950,
+      "source_id": 9769,
+      "category_id": 499,
+      "name": "Foule d'événements : finisseur de fractales",
+      "default_max": 25,
+      "requirement": "Terminer 25 fractales au niveau 51 ou supérieur dans les Fractales des Brumes.",
+      "mode": "Fractals",
+      "difficulty": "Medium",
+      "estimated_minutes": 180,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "fractales",
+        "evenements"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9966,
+      "source_id": 9974,
+      "category_id": 499,
+      "name": "Propriétaire d'accessoire légendaire",
+      "default_max": 1,
+      "requirement": "Lier n'importe quel accessoire légendaire.",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9969,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Initié des fractales",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "Fractals",
+      "difficulty": "Easy",
+      "estimated_minutes": 90,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "fractales"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10003,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Déjà vu, déjà fait",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "PvE",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pve"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10022,
+      "source_id": 10087,
+      "category_id": 499,
+      "name": "À la pointe de la mode",
+      "default_max": 2500,
+      "requirement": "Ajouter 2500 apparences uniques à la garde-robe de votre compte. Votre progression peut augmenter quand vous : • déverrouillez une nouvelle apparence • consultez un Archiviste à l'Œil du Nord",
+      "mode": "PvE",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 10037,
+      "source_id": 9884,
+      "category_id": 499,
+      "name": "Propriétaire d'anneau légendaire",
+      "default_max": 1,
+      "requirement": "Lier n'importe quel anneau légendaire.",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 10038,
+      "source_id": 10057,
+      "category_id": 499,
+      "name": "Achèvement de carte : points de passage déverrouillés",
+      "default_max": 200,
+      "requirement": "Avoir un personnage qui a déverrouillé 200 points de passage. Votre progression peut augmenter quand vous : • déverrouillez un nouveau point de passage • consultez un Archiviste à l'Œil du Nord",
+      "mode": "PvE",
+      "difficulty": "Easy",
+      "estimated_minutes": 45,
+      "solo_friendly": true,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste",
+        "exploration"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 10045,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Spécialiste des fractales",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "Fractals",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "fractales"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10058,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Dieu des Brumes",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "PvP",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pvp"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10060,
+      "source_id": 9711,
+      "category_id": 499,
+      "name": "Propriétaire de sac à dos légendaire",
+      "default_max": 1,
+      "requirement": "Lier n'importe quel objet de dos légendaire.",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 10064,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Maître d'héroïsme",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "PvE",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pve"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10068,
+      "source_id": 9847,
+      "category_id": 499,
+      "name": "Achèvement de carte : panoramas découverts",
+      "default_max": 100,
+      "requirement": "Avoir un personnage qui a vu 100 panoramas. Votre progression peut augmenter quand vous : • regardez un nouveau panorama • consultez un Archiviste à l'Œil du Nord",
+      "mode": "PvE",
+      "difficulty": "Easy",
+      "estimated_minutes": 45,
+      "solo_friendly": true,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste",
+        "exploration"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 10077,
+      "source_id": 10051,
+      "category_id": 499,
+      "name": "Propriétaire d'amulette légendaire",
+      "default_max": 1,
+      "requirement": "Lier n'importe quelle amulette légendaire.",
+      "mode": "PvE",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 10080,
+      "source_id": 9609,
+      "category_id": 499,
+      "name": "Accomplisseur",
+      "default_max": 1000,
+      "requirement": "Remporter au moins 1000 points de succès.",
+      "mode": "PvE",
+      "difficulty": "Easy",
+      "estimated_minutes": 45,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "points-succes"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10085,
+      "source_id": 9945,
+      "category_id": 499,
+      "name": "Foule d'événements : scelleur de brèches de la Tyrie",
+      "default_max": 100,
+      "requirement": "Obtenir 100 points de progression en fermant des brèches n'importe où en Tyrie.",
+      "mode": "PvE",
+      "difficulty": "Easy",
+      "estimated_minutes": 90,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "evenements"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10101,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Fana des raids en session rapide",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "Raids",
+      "difficulty": "Easy",
+      "estimated_minutes": 90,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "raid"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10127,
+      "source_id": null,
+      "category_id": 499,
+      "name": "Maître artisan",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "PvE",
+      "difficulty": "Easy",
+      "estimated_minutes": 90,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pve"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10134,
+      "source_id": 10025,
+      "category_id": 499,
+      "name": "Commandement suprême",
+      "default_max": 5,
+      "requirement": "Atteindre le niveau 80 avec au moins 5 personnages de votre compte. Votre progression augmente quand : • Vous atteignez le niveau 80 pour la première fois sur un personnage • Vous vous connectez sur un personnage de niveau 80 pour la première fois",
+      "mode": "PvE",
+      "difficulty": "Easy",
+      "estimated_minutes": 90,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pve"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9492,
+      "source_id": 10116,
+      "category_id": 497,
+      "name": "Armure légendaire : glorieux ardent, glorieux du Héros",
+      "default_max": 1,
+      "requirement": "Lier une pièce d'armure légendaire unique de JcJ. Les ensembles suivants sont éligibles : Glorieux ardent • Glorieux héros • Glorieux héros de la forge des Brumes",
+      "mode": "PvP",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9494,
+      "source_id": 9848,
+      "category_id": 497,
+      "name": "Prouesse JcJ : pourfendeur des Brumes I",
+      "default_max": 500,
+      "requirement": "Tuer ou aider à tuer 500 joueurs ennemis lors de matchs non classés, classés ou en tournoi de JcJ.",
+      "mode": "PvP",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "jcj-matchs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9595,
+      "source_id": 9763,
+      "category_id": 497,
+      "name": "Sac à dos légendaire : l'Ascension",
+      "default_max": 1,
+      "requirement": "Lier le sac à dos légendaire L'Ascension.",
+      "mode": "PvP",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9606,
+      "source_id": 10108,
+      "category_id": 497,
+      "name": "Champion du JcJ",
+      "default_max": 1,
+      "requirement": "Terminez n'importe quel objectif de succès de Champion du JcJ.",
+      "mode": "PvP",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pvp"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9625,
+      "source_id": 9844,
+      "category_id": 497,
+      "name": "Prouesse JcJ : gladiateur des Brumes I",
+      "default_max": 15000,
+      "requirement": "Obtenir 1000 points de rang dans des matchs non classés, classés ou en tournoi de JcJ.",
+      "mode": "PvP",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "jcj-matchs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9668,
+      "source_id": 10098,
+      "category_id": 497,
+      "name": "Prouesse JcJ : victoires en matchs classés I",
+      "default_max": 20,
+      "requirement": "Remporter 20 matchs de JcJ classés.",
+      "mode": "PvP",
+      "difficulty": "Medium",
+      "estimated_minutes": 180,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "jcj-matchs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9700,
+      "source_id": 10030,
+      "category_id": 497,
+      "name": "Pourfendeur : niveau 27",
+      "default_max": 1,
+      "requirement": "Terminer le niveau 27 du succès \"Pourfendeur\" puis consulter un Archiviste à l'Œil du Nord.",
+      "mode": "PvP",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": true,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9708,
+      "source_id": 9510,
+      "category_id": 497,
+      "name": "Prouesse JcJ : matchs Forteresse II",
+      "default_max": 50,
+      "requirement": "Jouer 50 matchs Forteresse en JcJ. Les victoires confèrent davantage de progression.",
+      "mode": "PvP",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "jcj-matchs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9764,
+      "source_id": 9939,
+      "category_id": 497,
+      "name": "Participant au classement de la ligue JcJ",
+      "default_max": 1,
+      "requirement": "Terminer à la place 250 ou mieux dans une ligue JcJ.",
+      "mode": "PvP",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pvp"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9822,
+      "source_id": 10091,
+      "category_id": 497,
+      "name": "Prouesse JcJ : conquérant des Brumes",
+      "default_max": 50,
+      "requirement": "Jouer 50 matchs non classés, classés ou des tournois de JcJ.",
+      "mode": "PvP",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "jcj-matchs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9892,
+      "source_id": 9805,
+      "category_id": 497,
+      "name": "Prouesse JcJ : gladiateur des Brumes II",
+      "default_max": 35000,
+      "requirement": "Obtenir 2000 points de rang dans des matchs non classés, classés ou en tournoi de JcJ.",
+      "mode": "PvP",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "jcj-matchs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9908,
+      "source_id": 9925,
+      "category_id": 497,
+      "name": "Gladiateur : niveau 5",
+      "default_max": 1,
+      "requirement": "Terminer le niveau 5 du succès \"Gladiateur\" puis consulter un Archiviste à l'Œil du Nord.",
+      "mode": "PvP",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": true,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9934,
+      "source_id": 9526,
+      "category_id": 497,
+      "name": "Amulette légendaire : Transcendance",
+      "default_max": 1,
+      "requirement": "Lier l'amulette légendaire Transcendance.",
+      "mode": "PvP",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9944,
+      "source_id": null,
+      "category_id": 497,
+      "name": "Assassin professionnel",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "PvP",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pvp"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9955,
+      "source_id": 10099,
+      "category_id": 497,
+      "name": "Prouesse JcJ : pourfendeur des Brumes II",
+      "default_max": 1000,
+      "requirement": "Tuer ou aider à tuer 1000 joueurs ennemis lors de matchs non classés, classés ou en tournoi de JcJ.",
+      "mode": "PvP",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "jcj-matchs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9995,
+      "source_id": 9529,
+      "category_id": 497,
+      "name": "Ère du JcJ : archétypes libres",
+      "default_max": 1000,
+      "requirement": "Remporter 1000 points de progression en participant à des matchs de JcJ avec n'importe quel archétype.",
+      "mode": "PvP",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pvp"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10014,
+      "source_id": 9680,
+      "category_id": 497,
+      "name": "Conquérant : niveau 21",
+      "default_max": 1,
+      "requirement": "Terminer le niveau 21 du succès \"Conquérant\" puis consulter un Archiviste à l'Œil du Nord.",
+      "mode": "PvP",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": true,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 10072,
+      "source_id": 9790,
+      "category_id": 497,
+      "name": "Prouesse JcJ : matchs Avancée II",
+      "default_max": 50,
+      "requirement": "Jouer 50 matchs Avancée en JcJ. Les victoires confèrent davantage de progression.",
+      "mode": "PvP",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "jcj-matchs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10073,
+      "source_id": 9580,
+      "category_id": 497,
+      "name": "Spécialiste des cartes JcJ",
+      "default_max": 1,
+      "requirement": "Terminez n'importe quel méta-succès de carte du JcJ.",
+      "mode": "PvP",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "exploration"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10075,
+      "source_id": 9716,
+      "category_id": 497,
+      "name": "Prouesse JcJ : matchs Avancée I",
+      "default_max": 20,
+      "requirement": "Jouer 20 matchs Avancée en JcJ. Les victoires confèrent davantage de progression.",
+      "mode": "PvP",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "jcj-matchs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10089,
+      "source_id": 9713,
+      "category_id": 497,
+      "name": "Triple champion de JcJ",
+      "default_max": 3,
+      "requirement": "Terminez 3 objectifs de succès de Champion du JcJ.",
+      "mode": "PvP",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pvp"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10092,
+      "source_id": 9882,
+      "category_id": 497,
+      "name": "Prouesse JcJ : victoires en matchs classés II",
+      "default_max": 50,
+      "requirement": "Remporter 50 matchs de JcJ classés.",
+      "mode": "PvP",
+      "difficulty": "Medium",
+      "estimated_minutes": 180,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "jcj-matchs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10100,
+      "source_id": 9770,
+      "category_id": 497,
+      "name": "Prouesse JcJ : matchs Forteresse I",
+      "default_max": 20,
+      "requirement": "Jouer 20 matchs Forteresse en JcJ. Les victoires confèrent davantage de progression.",
+      "mode": "PvP",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "jcj-matchs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10111,
+      "source_id": null,
+      "category_id": 497,
+      "name": "La route de la victoire",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "PvP",
+      "difficulty": "Medium",
+      "estimated_minutes": 120,
+      "solo_friendly": true,
+      "requires_archivist_visit": false,
+      "tags": [
+        "pvp"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9489,
+      "source_id": 9902,
+      "category_id": 493,
+      "name": "Sac à dos légendaire : Porteguerre",
+      "default_max": 1,
+      "requirement": "Lier le sac à dos légendaire Porteguerre.",
+      "mode": "WvW",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9499,
+      "source_id": 9986,
+      "category_id": 493,
+      "name": "Fléau des dolyaks : niveau 3",
+      "default_max": 1,
+      "requirement": "Terminer le niveau 3 du succès \"Fléau des dolyaks\" puis consulter un Archiviste à l'Œil du Nord.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9513,
+      "source_id": 4642,
+      "category_id": 493,
+      "name": "Razziafelis de compagnie",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "WvW",
+      "difficulty": "Easy",
+      "estimated_minutes": 90,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "wvw"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9522,
+      "source_id": 9563,
+      "category_id": 493,
+      "name": "Protecteur de monde : conquérant des forts",
+      "default_max": 50,
+      "requirement": "Capturer fort pour votre monde.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "mcm-objectifs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9530,
+      "source_id": 9724,
+      "category_id": 493,
+      "name": "Protecteur de monde : conquérant des châteaux",
+      "default_max": 25,
+      "requirement": "Capturer le Château Brumepierre fois.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "mcm-objectifs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9533,
+      "source_id": 9681,
+      "category_id": 493,
+      "name": "Protecteur de monde : conquérant des tours",
+      "default_max": 250,
+      "requirement": "Capturer tour pour votre monde.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "mcm-objectifs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9583,
+      "source_id": 10032,
+      "category_id": 493,
+      "name": "Protecteur de monde : conquérant d'objectifs",
+      "default_max": 500,
+      "requirement": "Capturer objectif pour votre monde.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "mcm-objectifs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9632,
+      "source_id": 9518,
+      "category_id": 493,
+      "name": "Protecteur de monde : éliminations de joueurs",
+      "default_max": 1500,
+      "requirement": "Tuer joueur pour votre monde.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "mcm-objectifs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9653,
+      "source_id": 9587,
+      "category_id": 493,
+      "name": "Ère du McM : archétypes libres",
+      "default_max": 1000,
+      "requirement": "Remporter 1000 points de progression en participant à diverses activités en Monde contre Monde. Les activités incluent l'élimination de joueurs, la capture d'objectifs et la défense d'objectifs.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "wvw"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9655,
+      "source_id": 9717,
+      "category_id": 493,
+      "name": "Prenez tout ce que vous voyez : niveau 3",
+      "default_max": 1,
+      "requirement": "Terminer le niveau 3 du succès \"Prenez tout ce que vous voyez\" puis consulter un Archiviste à l'Œil du Nord.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9696,
+      "source_id": 9637,
+      "category_id": 493,
+      "name": "Tout ce que nous voyons est à nous : niveau 3",
+      "default_max": 1,
+      "requirement": "Terminer le niveau 3 du succès \"Tout ce que nous voyons est à nous\" puis consulter un Archiviste à l'Œil du Nord.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9722,
+      "source_id": 9493,
+      "category_id": 493,
+      "name": "Accessoire légendaire : Discorde infinie",
+      "default_max": 1,
+      "requirement": "Lier l'accessoire légendaire Discorde infinie.",
+      "mode": "WvW",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9740,
+      "source_id": 9528,
+      "category_id": 493,
+      "name": "Vive le camping : niveau 3",
+      "default_max": 1,
+      "requirement": "Terminer le niveau 3 du succès \"Vive le camping\" puis consulter un Archiviste à l'Œil du Nord.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9748,
+      "source_id": 9889,
+      "category_id": 493,
+      "name": "N'approchez pas ! : niveau 2",
+      "default_max": 1,
+      "requirement": "Terminer le niveau 2 du succès \"N'approchez pas !\" puis consulter un Archiviste à l'Œil du Nord.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9772,
+      "source_id": 10049,
+      "category_id": 493,
+      "name": "Roi du château : niveau 3",
+      "default_max": 1,
+      "requirement": "Terminer le niveau 3 du succès \"Roi du château\" puis consulter un Archiviste à l'Œil du Nord.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9773,
+      "source_id": 9543,
+      "category_id": 493,
+      "name": "Armure légendaire : héros triomphant",
+      "default_max": 1,
+      "requirement": "Lier une pièce d'armure légendaire unique du McM. Les ensembles suivants sont éligibles : • Héros triomphant • Héros triomphant de la forge des Brumes",
+      "mode": "WvW",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9835,
+      "source_id": 9485,
+      "category_id": 493,
+      "name": "Rang McM : légende",
+      "default_max": 1,
+      "requirement": "Atteindre le rang 120 du McM puis consulter un Archiviste à l'Œil du Nord.",
+      "mode": "WvW",
+      "difficulty": "Medium",
+      "estimated_minutes": 180,
+      "solo_friendly": false,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9849,
+      "source_id": 10063,
+      "category_id": 493,
+      "name": "Vengeur du royaume : niveau 3",
+      "default_max": 1,
+      "requirement": "Terminer le niveau 3 du succès \"Vengeur du royaume\" puis consulter un Archiviste à l'Œil du Nord.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 9855,
+      "source_id": 9895,
+      "category_id": 493,
+      "name": "Anneau légendaire : Confluence",
+      "default_max": 1,
+      "requirement": "Lier l'anneau légendaire Confluence.",
+      "mode": "WvW",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "legendaire"
+      ],
+      "tip": "Objectif long terme : profite de la marge de la catégorie si tu ne l'as pas déjà débloqué."
+    },
+    {
+      "wrapper_id": 9899,
+      "source_id": 9657,
+      "category_id": 493,
+      "name": "Protecteur de monde : destructeur de caravanes",
+      "default_max": 50,
+      "requirement": "Détruire caravane de ravitaillement ennemie.",
+      "mode": "WvW",
+      "difficulty": "Medium",
+      "estimated_minutes": 180,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "mcm-objectifs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9930,
+      "source_id": 9767,
+      "category_id": 493,
+      "name": "Protecteur de monde : conquérant des camps",
+      "default_max": 100,
+      "requirement": "Capturer camp de ravitaillement pour votre monde.",
+      "mode": "WvW",
+      "difficulty": "Medium",
+      "estimated_minutes": 180,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "mcm-objectifs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 9953,
+      "source_id": 5433,
+      "category_id": 493,
+      "name": "Divinité du McM",
+      "default_max": 1,
+      "requirement": "Terminer le ou les succès respectif(s), puis revendiquer la récompense.",
+      "mode": "WvW",
+      "difficulty": "LongGrind",
+      "estimated_minutes": 1500,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "wvw"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10088,
+      "source_id": 9573,
+      "category_id": 493,
+      "name": "Protecteur de monde : défenseur d'objectifs",
+      "default_max": 200,
+      "requirement": "Défendre objectif pour votre monde.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": false,
+      "tags": [
+        "mcm-objectifs"
+      ],
+      "tip": null
+    },
+    {
+      "wrapper_id": 10105,
+      "source_id": 10070,
+      "category_id": 493,
+      "name": "Ce n'est pas la place qui manque ici : niveau 3",
+      "default_max": 1,
+      "requirement": "Terminer le niveau 3 du succès \"Ce n'est pas la place qui manque ici\" puis consulter un Archiviste à l'Œil du Nord.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    },
+    {
+      "wrapper_id": 10118,
+      "source_id": 9853,
+      "category_id": 493,
+      "name": "Meilleur ami des dolyaks de bât : niveau 3",
+      "default_max": 1,
+      "requirement": "Terminer le niveau 3 du succès \"Meilleur ami des dolyaks de bât\" puis consulter un Archiviste à l'Œil du Nord.",
+      "mode": "WvW",
+      "difficulty": "Hard",
+      "estimated_minutes": 480,
+      "solo_friendly": false,
+      "requires_archivist_visit": true,
+      "tags": [
+        "archiviste"
+      ],
+      "tip": "Pense à parler à l'Archiviste à l'Œil du Nord pour synchroniser ta progression rétroactive."
+    }
+  ]
+}

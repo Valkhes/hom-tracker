@@ -1,0 +1,24 @@
+[package]
+name = "hom-desktop"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "hom-tracker"
+path = "src/main.rs"
+
+[dependencies]
+hom-domain.workspace = true
+hom-application.workspace = true
+hom-infrastructure.workspace = true
+chrono.workspace = true
+eframe.workspace = true
+egui.workspace = true
+open.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[lints]
+workspace = true
