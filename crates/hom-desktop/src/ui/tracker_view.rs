@@ -1,9 +1,12 @@
-use egui::{ProgressBar, RichText};
+use egui::RichText;
 use hom_application::TrackerSnapshot;
 use hom_domain::{CategoryId, CompletionState, Difficulty, DurationEstimate, MonumentObjective};
 
 use crate::runtime::{UiCommand, WorkerHandle};
-use crate::theme::{self, DANGER, GOLD, PRISMATIC, SUCCESS, TEXT_MUTED, WARNING};
+use crate::theme::{
+    self, ACCENT, BORDER_STRONG, DANGER, GOLD, PRISMATIC, SUCCESS, TEXT_MUTED, TEXT_PRIMARY,
+    TEXT_SECONDARY, WARNING,
+};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum StateFilter {
@@ -20,7 +23,7 @@ impl StateFilter {
         match self {
             Self::All => "Tous",
             Self::Incomplete => "Non validés",
-            Self::ReadyToClaim => "À revendiquer !",
+            Self::ReadyToClaim => "À revendiquer",
             Self::InProgress => "En cours",
             Self::Claimed => "Validés",
             Self::Favorites => "Favoris ★",
@@ -71,21 +74,20 @@ pub fn render(
     worker: &WorkerHandle,
 ) {
     ui.label(
-        RichText::new("Catalogue complet du Panthéon des Hauts Faits")
-            .size(18.0)
+        RichText::new("Tous les succès du Panthéon")
+            .size(19.0)
             .strong()
-            .color(GOLD),
+            .color(TEXT_PRIMARY),
     );
-    ui.add_space(6.0);
+    ui.add_space(8.0);
 
     // Search & filter toolbar
     theme::card_frame().show(ui, |ui| {
         ui.horizontal_wrapped(|ui| {
-            ui.label("Recherche :");
             ui.add(
                 egui::TextEdit::singleline(&mut state.search)
-                    .hint_text("fractale, légendaire, archiviste, McM...")
-                    .desired_width(220.0),
+                    .hint_text("Rechercher (fractale, légendaire, archiviste, McM...)")
+                    .desired_width(270.0),
             );
 
             egui::ComboBox::from_id_salt("tracker_cat")
@@ -131,7 +133,7 @@ pub fn render(
         });
     });
 
-    ui.add_space(8.0);
+    ui.add_space(10.0);
 
     let query = state.search.trim().to_lowercase();
     let mut rows: Vec<(&str, &MonumentObjective)> = snapshot
@@ -185,78 +187,88 @@ pub fn render(
     }
 
     ui.label(
-        RichText::new(format!("{} objectif(s) affiché(s)", rows.len()))
+        RichText::new(format!("{} objectif(s)", rows.len()))
             .size(12.0)
             .color(TEXT_MUTED),
     );
-    ui.add_space(4.0);
+    ui.add_space(6.0);
 
     for (cat_name, obj) in rows {
-        theme::card_frame().show(ui, |ui| {
+        let state_color = match obj.state {
+            CompletionState::Claimed => SUCCESS,
+            CompletionState::ReadyToClaim => WARNING,
+            CompletionState::InProgress => ACCENT,
+            CompletionState::NotStarted => BORDER_STRONG,
+        };
+
+        theme::accent_card(ui, state_color, |ui| {
             ui.horizontal(|ui| {
                 let star = if obj.is_favorite { "★" } else { "☆" };
                 if ui
-                    .button(RichText::new(star).color(if obj.is_favorite { GOLD } else { TEXT_MUTED }))
+                    .button(
+                        RichText::new(star).color(if obj.is_favorite { GOLD } else { TEXT_MUTED }),
+                    )
                     .clicked()
                 {
                     worker.send(UiCommand::ToggleFavorite(obj.wrapper_id));
                 }
 
-                ui.label(RichText::new(&obj.name).size(14.5).strong());
-                ui.label(RichText::new(format!("({cat_name})")).size(12.0).color(TEXT_MUTED));
+                ui.label(RichText::new(&obj.name).size(14.5).strong().color(TEXT_PRIMARY));
+                ui.label(RichText::new(format!("• {cat_name}")).size(12.0).color(TEXT_MUTED));
 
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                    if ui.button("Wiki").clicked() {
+                    if ui.button("Wiki ↗").clicked() {
                         let _ = open::that(obj.wiki_url());
                     }
-                    let state_color = match obj.state {
-                        CompletionState::Claimed => SUCCESS,
-                        CompletionState::ReadyToClaim => WARNING,
-                        CompletionState::InProgress => PRISMATIC,
-                        CompletionState::NotStarted => TEXT_MUTED,
-                    };
-                    theme::badge(ui, obj.state.label_fr(), state_color);
+                    theme::pill(
+                        ui,
+                        obj.state.label_fr(),
+                        if obj.state == CompletionState::NotStarted {
+                            TEXT_MUTED
+                        } else {
+                            state_color
+                        },
+                    );
                     if !obj.state.is_claimed() {
-                        theme::badge(
+                        theme::pill(
                             ui,
                             &DurationEstimate::format_human(obj.estimated_remaining_minutes()),
                             PRISMATIC,
                         );
                     }
                     if obj.requires_archivist_visit {
-                        theme::badge(ui, "Archiviste", GOLD);
+                        theme::pill(ui, "Archiviste", GOLD);
                     }
                     if obj.difficulty == Difficulty::LongGrind {
-                        theme::badge(ui, "Long grind", DANGER);
+                        theme::pill(ui, "Long grind", DANGER);
                     }
                 });
             });
 
-            ui.add_space(4.0);
-            ui.label(RichText::new(&obj.requirement).size(12.0).color(TEXT_MUTED));
-            ui.add_space(4.0);
+            ui.add_space(5.0);
+            ui.label(RichText::new(&obj.requirement).size(12.5).color(TEXT_SECONDARY));
+            ui.add_space(6.0);
 
-            ui.add(
-                ProgressBar::new(obj.progress.ratio())
-                    .text(format!(
+            ui.horizontal(|ui| {
+                ui.label(
+                    RichText::new(format!(
                         "{} / {} ({:.0}%)",
                         obj.progress.current(),
                         obj.progress.max(),
                         obj.progress.percent()
                     ))
-                    .desired_height(14.0)
-                    .fill(match obj.state {
-                        CompletionState::Claimed => SUCCESS,
-                        CompletionState::ReadyToClaim => WARNING,
-                        _ => PRISMATIC,
-                    }),
-            );
+                    .size(11.5)
+                    .color(TEXT_MUTED),
+                );
+            });
+            ui.add_space(2.0);
+            theme::slim_progress_bar(ui, obj.progress.ratio(), state_color, 6.0, &[]);
 
             if let Some(tip) = &obj.tip {
-                ui.add_space(3.0);
-                ui.label(RichText::new(format!("💡 {tip}")).size(11.5).color(GOLD));
+                ui.add_space(5.0);
+                ui.label(RichText::new(format!("Astuce : {tip}")).size(12.0).color(GOLD));
             }
         });
-        ui.add_space(6.0);
+        ui.add_space(7.0);
     }
 }

@@ -16,7 +16,10 @@ fn main() -> eframe::Result {
         )
         .init();
 
-    let app_core = build_application().expect("impossible d'initialiser hom-tracker");
+    let mut app_core = build_application().expect("impossible d'initialiser hom-tracker");
+    if std::env::args().any(|arg| arg == "--demo") {
+        let _ = app_core.set_demo_mode(true);
+    }
 
     let native_options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
